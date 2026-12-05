@@ -42,8 +42,8 @@
     "bcrypt": "5.1.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-angular": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-angular": "21.3.0",
     "@nestjs/common": "12.6.2",
     "@nestjs/core": "12.6.2",
     "@nestjs/platform-express": "12.6.2",
@@ -59,7 +59,7 @@
     "eslint-plugin-prettier": "5.5.7",
     "husky": "9.1.7",
     "jest": "30.5.2",
-    "lint-staged": "17.6.2",
+    "lint-staged": "17.6.3",
     "prettier": "3.10.1",
     "pretty-quick": "4.2.2",
     "reflect-metadata": "0.2.2",
