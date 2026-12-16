@@ -63,7 +63,7 @@
     "prettier": "3.10.2",
     "pretty-quick": "4.2.2",
     "reflect-metadata": "0.2.2",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "rxjs": "7.8.2",
     "semantic-release": "26.0.2",
     "ts-jest": "29.4.15",
