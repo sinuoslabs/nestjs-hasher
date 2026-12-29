@@ -66,7 +66,7 @@
     "rimraf": "6.1.6",
     "rxjs": "7.8.2",
     "semantic-release": "26.0.3",
-    "ts-jest": "29.4.15",
+    "ts-jest": "29.4.16",
     "typescript": "7.1.2"
   },
   "lint-staged": {
